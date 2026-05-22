@@ -1,0 +1,8 @@
+chrome_profile_data/
+data/
+media/
+logs/
+__pycache__/
+*.pyc
+.env
+*.db
